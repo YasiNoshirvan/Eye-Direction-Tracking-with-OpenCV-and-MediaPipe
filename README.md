@@ -18,7 +18,7 @@ It contains **two separate scripts with different input files**:
 
 | Demo | Python file | Input data | What it shows |
 | --- | --- | --- | --- |
-| 📸 **Still image** | `eye_tracking_image.py` | `face_hd.jpg` | Detects the face and left-eye landmarks, then marks an estimated pupil position. |
+| 📸 **image** | `eye_tracking_image.py` | `face_hd.jpg` | Detects the face and left-eye landmarks, then marks an estimated pupil position. |
 | 🎬 **Video** | `eye_tracking_videos.py` | `eye_tracking.mp4` | Processes the video frame by frame and labels approximate eye direction as **Left**, **Center**, or **Right**. |
 
 **The image file is only the input of the image script; the MP4 is only the input of the video script.** They are not interchangeable.
@@ -83,24 +83,6 @@ Image (face_hd.jpg) OR Video (eye_tracking.mp4)
 ```
 
 This uses basic image processing rather than a trained gaze-estimation model.
-
-## 📁 Repository structure
-
-```text
-.
-├── eye_tracking_image.py         # Runs on face_hd.jpg
-├── eye_tracking_videos.py        # Runs on eye_tracking.mp4
-├── face_hd.jpg                   # Input data for the image script
-├── eye_tracking.mp4              # Input data for the video script
-├── blaze_face_short_range.tflite # MediaPipe face model
-├── face_landmarker.task          # MediaPipe face landmark model
-├── examples/
-│   └── video_input_frame.jpg     # Sample frame from input video, for README
-├── requirements.txt
-└── README.md
-```
-
-After executing the scripts, `examples/` can also contain `image_output.jpg` and `output_frame.jpg`.
 
 ## 🚀 Installation & usage
 
