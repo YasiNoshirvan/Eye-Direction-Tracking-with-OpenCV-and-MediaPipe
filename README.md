@@ -97,12 +97,6 @@ The input is **`eye_tracking.mp4`**. During playback, press **S** to capture an 
 
 These are experimental values; results can change with lighting, eye size and camera angle.
 
-## ⚠️ Limitations
-
-- The detector considers **only the left eye**.
-- The largest dark contour is **not always the pupil**; eyelashes, shadows, and blinking may affect the result.
-- The direction labels are **rough estimates relative to the cropped eye region**; they are not calibrated gaze measurements.
-- No accuracy benchmark or person-independent evaluation is included.
 
 ## 🛠️ Tech stack
 
